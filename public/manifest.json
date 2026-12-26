@@ -1,0 +1,30 @@
+{
+  "name": "Saraswatam - Online Learning & Books",
+  "short_name": "Saraswatam",
+  "description": "Saraswatam Educational & Vedic Books Store",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#de9443",
+  "icons": [
+    {
+      "src": "/img/logo/yantra-emblem.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/logo/yantra-emblem.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}

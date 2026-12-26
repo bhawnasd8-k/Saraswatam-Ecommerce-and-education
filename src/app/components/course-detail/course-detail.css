@@ -1,0 +1,838 @@
+/* ==========================================================================
+   Course Detail Page Styles (Grounded in Reference UI/UX)
+   Theme:
+   - Primary: var(--theme, #de9443) / #f09525
+   - Dark Navy: #0F172A / #1E293B
+   - Border: #E2E8F0 / #D4DCED
+   - White / Light Backgrounds: #FFFFFF / #F8FAFC
+   ========================================================================== */
+
+.course-detail-wrapper {
+  background-color: var(--body, #F8FAFC);
+  min-height: 100vh;
+  padding-bottom: 80px;
+  color: var(--text, #4F536C);
+  font-family: inherit;
+}
+
+.course-detail-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 1. Breadcrumbs */
+.course-breadcrumb-bar {
+  padding: 24px 0 18px 0;
+}
+
+.course-breadcrumb-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13.5px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-link {
+  color: var(--theme, #de9443);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover {
+  color: var(--theme2, #f09525);
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  color: #94A3B8;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb-current {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   2. TOP COURSE HERO INFORMATION CARD
+   ========================================================================== */
+.course-hero-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+/* Left Column: Large Thumbnail Image */
+.course-hero-thumbnail-wrap {
+  width: 380px;
+  min-width: 380px;
+  height: 240px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  flex-shrink: 0;
+}
+
+.course-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.course-hero-card:hover .course-hero-img {
+  transform: scale(1.03);
+}
+
+/* Orange Discount Badge on Image */
+.course-badge-pill {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 5px 13px;
+  background-color: var(--theme, #de9443);
+  color: #FFFFFF;
+  font-size: 11.5px;
+  font-weight: 800;
+  border-radius: 50px;
+  z-index: 3;
+  box-shadow: 0 2px 8px rgba(222, 148, 67, 0.35);
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+/* Right Column: Course Information */
+.course-hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Fixed Class Timing Badge at Top-Right Corner of Hero Card */
+.course-hero-class-time-badge {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(222, 148, 67, 0.4);
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+  box-shadow: 0 2px 10px rgba(222, 148, 67, 0.08);
+  z-index: 5;
+  white-space: nowrap;
+}
+
+.course-hero-class-time-badge .class-time-icon {
+  color: var(--theme, #de9443);
+  flex-shrink: 0;
+}
+
+.course-hero-class-time-badge .class-time-text {
+  letter-spacing: 0.1px;
+}
+
+.course-cat-tag {
+  display: inline-block;
+  padding: 5px 16px;
+  background-color: #FFF4E5;
+  color: #D97706;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 50px;
+  width: fit-content;
+  margin-bottom: 12px;
+  letter-spacing: 0.3px;
+}
+
+.course-main-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #0F172A;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+  margin-bottom: 14px;
+}
+
+/* Metadata Badges Row */
+.course-meta-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.course-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.course-meta-pill.pill-rating {
+  background-color: #FFFBEB;
+  border-color: #FDE68A;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.course-meta-pill.pill-rating .star-icon {
+  color: #F59E0B;
+  fill: #F59E0B;
+}
+
+.course-meta-pill .meta-icon {
+  color: #3B82F6;
+}
+
+.course-main-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0;
+  max-width: 720px;
+}
+
+/* ==========================================================================
+   3. COURSE CONTENT SECTION
+   ========================================================================== */
+.course-content-section {
+  margin-top: 36px;
+}
+
+/* Navigation Tab Bar */
+.content-nav-bar {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.content-nav-tabs {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.content-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  color: #64748B;
+  cursor: pointer;
+  padding: 6px 0;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.content-tab-btn.active {
+  color: var(--theme, #de9443);
+  font-weight: 800;
+}
+
+.content-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--theme, #de9443);
+  border-radius: 3px;
+}
+
+.content-tab-btn .tab-icon {
+  color: inherit;
+}
+
+.total-lessons-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: #F0F9FF;
+  border: 1px solid #BAE6FD;
+  border-radius: 50px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0284C7;
+}
+
+/* ==========================================================================
+   4. CATEGORY ACCORDIONS
+   ========================================================================== */
+.course-sections-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-accordion-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.section-accordion-card.expanded {
+  border-color: var(--theme, #de9443);
+  box-shadow: 0 6px 20px rgba(222, 148, 67, 0.09);
+}
+
+.section-accordion-header {
+  width: 100%;
+  padding: 18px 22px;
+  background-color: #FFFFFF;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+  outline: none;
+}
+
+.section-accordion-header:hover {
+  background-color: #FAFBFD;
+}
+
+.section-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.section-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #FFF4E5;
+  color: var(--theme, #de9443);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.section-accordion-header:hover .section-icon-box {
+  transform: scale(1.05);
+  background-color: var(--theme, #de9443);
+  color: #FFFFFF;
+}
+
+.section-title-text {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+}
+
+.section-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.section-lesson-count {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0284C7;
+  background-color: #F0F9FF;
+  border: 1px solid #BAE6FD;
+  padding: 4px 13px;
+  border-radius: 50px;
+  white-space: nowrap;
+}
+
+.section-chevron {
+  color: #64748B;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s ease;
+}
+
+.section-chevron.rotated {
+  transform: rotate(180deg);
+  color: var(--theme, #de9443);
+}
+
+/* ==========================================================================
+   5. LESSON ROWS
+   ========================================================================== */
+.section-lessons-list {
+  padding: 8px 22px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid #F1F5F9;
+  background-color: #FFFFFF;
+}
+
+.lesson-row-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background-color: #FAFBFD;
+  border: 1px solid #F1F5F9;
+  border-radius: 14px;
+  transition: all 0.22s ease;
+  gap: 16px;
+}
+
+.lesson-row-card:hover {
+  background-color: #FFFFFF;
+  border-color: var(--theme, #de9443);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(222, 148, 67, 0.08);
+}
+
+.lesson-row-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Actual Thumbnail + Play Icon Overlay */
+.lesson-thumbnail-wrap {
+  width: 92px;
+  height: 56px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+  background-color: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.lesson-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.lesson-row-card:hover .lesson-thumb-img {
+  transform: scale(1.08);
+}
+
+.thumbnail-play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.lesson-row-card:hover .thumbnail-play-overlay {
+  background: rgba(15, 23, 42, 0.2);
+}
+
+.thumb-play-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.lesson-row-card:hover .thumb-play-circle {
+  transform: scale(1.1);
+  background: var(--theme, #de9443);
+  color: #FFFFFF;
+}
+
+.lesson-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.lesson-row-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+/* Preview Button with Play Icon */
+.btn-lesson-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 18px;
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--theme, #de9443);
+  color: var(--theme, #de9443);
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(222, 148, 67, 0.1);
+  white-space: nowrap;
+}
+
+.btn-lesson-preview:hover {
+  background-color: var(--theme, #de9443);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(222, 148, 67, 0.3);
+}
+
+.btn-lesson-preview .preview-play-icon {
+  color: inherit;
+}
+
+.lesson-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748B;
+  min-width: 58px;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+
+.lesson-duration .clock-icon {
+  color: #94A3B8;
+}
+
+/* ==========================================================================
+   6. VIDEO PREVIEW MODAL
+   ========================================================================== */
+.course-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  animation: fadeInModal 0.2s ease forwards;
+}
+
+.course-preview-modal {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 760px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  animation: scaleUpModal 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  border: 1px solid #E2E8F0;
+}
+
+.modal-header-bar {
+  padding: 16px 22px;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FAFBFD;
+}
+
+.modal-lesson-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-cat-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--theme, #de9443);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.modal-title-text {
+  font-size: 17px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+}
+
+.modal-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  background-color: #FEE2E2;
+  color: #EF4444;
+  border-color: #FCA5A5;
+}
+
+.modal-player-wrap {
+  width: 100%;
+  height: 380px;
+  background-color: #0F172A;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.modal-poster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+}
+
+.modal-player-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 24px;
+}
+
+.modal-big-play-btn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: var(--theme, #de9443);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.2s ease;
+  box-shadow: 0 8px 24px rgba(222, 148, 67, 0.5);
+  padding-left: 4px;
+}
+
+.modal-big-play-btn:hover {
+  transform: scale(1.1);
+  background-color: var(--theme2, #f09525);
+}
+
+.modal-footer-bar {
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  border-top: 1px solid #F1F5F9;
+}
+
+.modal-duration-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748B;
+}
+
+@keyframes fadeInModal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUpModal {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ==========================================================================
+   7. RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 992px) {
+  .course-hero-card {
+    flex-direction: column;
+    padding: 24px;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .course-hero-thumbnail-wrap {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 240px;
+  }
+
+  .course-main-title {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .course-detail-container {
+    padding: 0 16px;
+  }
+
+  .course-hero-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .course-hero-thumbnail-wrap {
+    height: 200px;
+  }
+
+  .course-main-title {
+    font-size: 22px;
+  }
+
+  .course-main-desc {
+    font-size: 13.5px;
+  }
+
+  .content-nav-bar {
+    padding: 10px 16px;
+  }
+
+  .section-accordion-header {
+    padding: 14px 16px;
+  }
+
+  .section-title-text {
+    font-size: 15px;
+  }
+
+  .section-icon-box {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .section-lessons-list {
+    padding: 6px 14px 14px 14px;
+  }
+
+  .lesson-row-card {
+    padding: 10px 12px;
+    gap: 12px;
+  }
+
+  .lesson-thumbnail-wrap {
+    width: 78px;
+    height: 48px;
+  }
+
+  .lesson-title {
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 576px) {
+  .course-meta-pills-row {
+    gap: 6px;
+  }
+
+  .course-meta-pill {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .lesson-row-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .lesson-row-left {
+    width: 100%;
+  }
+
+  .lesson-row-right {
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px dashed #E2E8F0;
+    padding-top: 8px;
+  }
+
+  .modal-player-wrap {
+    height: 260px;
+  }
+}

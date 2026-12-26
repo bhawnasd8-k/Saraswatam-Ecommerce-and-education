@@ -1,0 +1,818 @@
+/* Ensure border-box sizing across all scoped components */
+.pageWrapper,
+.pageWrapper *,
+.pageWrapper *::before,
+.pageWrapper *::after {
+  box-sizing: border-box;
+}
+
+.pageWrapper {
+  background-color: var(--bg, #fdf6ec);
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* Breadcrumb Section */
+.breadcrumbSection {
+  background-color: #f6ebd9;
+  border-bottom: 1px solid rgba(222, 148, 67, 0.15);
+  padding: 24px 0;
+  margin-bottom: 40px;
+}
+
+.breadcrumbContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.breadcrumbNav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text, #4f536c);
+}
+
+.breadcrumbNav a {
+  color: var(--text, #4f536c);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbNav a:hover {
+  color: var(--theme, #de9443);
+}
+
+.breadcrumbNav span {
+  color: var(--theme, #de9443);
+  font-weight: 600;
+}
+
+/* Main Container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Page Header */
+.pageHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--header, #050505);
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--text, #4f536c);
+  margin: 0;
+}
+
+/* Layout Grid */
+.checkoutGrid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Cards */
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  padding: 28px;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--header, #050505);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cardTitleNumber {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: rgba(222, 148, 67, 0.15);
+  color: var(--theme, #de9443);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.itemCountBadge {
+  background-color: #fdf6ec;
+  color: var(--theme, #de9443);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Form Styles */
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.required {
+  color: #e53e3e;
+  margin-left: 2px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 14.5px;
+  color: var(--header, #050505);
+  background-color: #f8fafc;
+  outline: none;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.select {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 12px 42px 12px 16px !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  font-size: 14.5px !important;
+  color: var(--header, #050505) !important;
+  background-color: #f8fafc !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 16px center !important;
+  background-size: 16px 16px !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  outline: none !important;
+  transition: all 0.2s ease !important;
+  font-family: inherit !important;
+  cursor: pointer !important;
+}
+
+/* Hide native select when followed by jQuery nice-select to eliminate duplicate arrows */
+.select[style*="display: none"],
+.formGroup select.select:has(+ :global(.nice-select)) {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Checkout Dropdown (Nice Select) Scoped Theme Overrides
+   ========================================================================== */
+
+/* The nice-select input wrapper */
+.formGroup :global(.nice-select) {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 48px !important;
+  line-height: 46px !important;
+  padding: 0 42px 0 16px !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 12px !important;
+  background-color: #f8fafc !important;
+  background-image: none !important; /* Eliminates duplicate background arrows */
+  position: relative !important;
+  float: none !important;
+  clear: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+  font-family: inherit !important;
+  text-align: left !important;
+  user-select: none !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+/* Active & Open state of the input trigger */
+.formGroup :global(.nice-select:focus),
+.formGroup :global(.nice-select:active),
+.formGroup :global(.nice-select.open) {
+  border-color: var(--theme, #de9443) !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 3.5px rgba(222, 148, 67, 0.15) !important;
+  outline: none !important;
+}
+
+/* Current selected text */
+.formGroup :global(.nice-select .current) {
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  color: var(--header, #050505) !important;
+  display: block !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+  line-height: normal !important;
+  pointer-events: none !important;
+}
+
+/* Clear any duplicate pseudo-elements */
+.formGroup :global(.nice-select::before),
+.formGroup :global(.nice-select:before) {
+  content: none !important;
+  display: none !important;
+}
+
+/* Single precise chevron arrow: centered vertically, placed inside right edge */
+.formGroup :global(.nice-select::after),
+.formGroup :global(.nice-select:after) {
+  content: '' !important;
+  display: block !important;
+  position: absolute !important;
+  top: 50% !important;
+  right: 18px !important;
+  left: auto !important;
+  width: 8px !important;
+  height: 8px !important;
+  margin: 0 !important;
+  margin-top: -6px !important;
+  border: none !important;
+  border-bottom: 2px solid #64748b !important;
+  border-right: 2px solid #64748b !important;
+  transform-origin: 66% 66% !important;
+  transform: rotate(45deg) !important; /* Downward chevron when closed */
+  transition: transform 0.2s ease, border-color 0.2s ease, margin-top 0.2s ease !important;
+  pointer-events: none !important;
+}
+
+/* Upward chevron when dropdown is open */
+.formGroup :global(.nice-select.open::after),
+.formGroup :global(.nice-select.open:after) {
+  transform: rotate(-135deg) !important; /* Upward chevron when open */
+  margin-top: -2px !important;
+  border-color: var(--theme, #de9443) !important;
+}
+
+/* Dropdown list popup: white background, clean border, soft shadow, perfect alignment */
+.formGroup :global(.nice-select .list) {
+  position: absolute !important;
+  top: calc(100% + 6px) !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  background-color: #ffffff !important; /* Fixes unwanted orange background */
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), 0 4px 10px rgba(0, 0, 0, 0.04) !important;
+  padding: 6px 0 !important;
+  margin: 0 !important;
+  max-height: 240px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  z-index: 1000 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transform: scale(0.98) translateY(-4px) !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-sizing: border-box !important;
+}
+
+/* Open dropdown animation & visibility */
+.formGroup :global(.nice-select.open .list) {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  display: block !important;
+  transform: scale(1) translateY(0) !important;
+}
+
+/* Dropdown items (options) */
+.formGroup :global(.nice-select .option) {
+  padding: 10px 16px !important;
+  font-size: 14.5px !important;
+  line-height: 1.4 !important;
+  min-height: auto !important;
+  color: #1e293b !important;
+  background-color: transparent !important;
+  border: none !important; /* Fixes black borders */
+  border-bottom: 1px solid #f1f5f9 !important; /* Subtle separator */
+  text-align: left !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.formGroup :global(.nice-select .option:last-child) {
+  border-bottom: none !important;
+}
+
+/* Hover & Focus state */
+.formGroup :global(.nice-select .option:hover),
+.formGroup :global(.nice-select .option.focus) {
+  background-color: #fff9f2 !important; /* Subtle theme tint */
+  color: var(--theme, #de9443) !important;
+}
+
+/* Selected state */
+.formGroup :global(.nice-select .option.selected) {
+  background-color: #fef3e2 !important;
+  color: var(--theme, #de9443) !important;
+  font-weight: 700 !important;
+}
+
+/* Dropdown Custom Scrollbar */
+.formGroup :global(.nice-select .list::-webkit-scrollbar) {
+  width: 5px !important;
+}
+
+.formGroup :global(.nice-select .list::-webkit-scrollbar-thumb) {
+  background: #cbd5e1 !important;
+  border-radius: 4px !important;
+}
+
+.formGroup :global(.nice-select .list::-webkit-scrollbar-thumb:hover) {
+  background: #94a3b8 !important;
+}
+
+.formGroup :global(.nice-select .list::-webkit-scrollbar-track) {
+  background: #f8fafc !important;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--theme, #de9443);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3.5px rgba(222, 148, 67, 0.15);
+}
+
+.inputError {
+  border-color: #e53e3e !important;
+  background-color: #fff5f5 !important;
+}
+
+.errorText {
+  font-size: 12px;
+  color: #e53e3e;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Checkbox Label Group */
+.checkboxGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--header, #050505);
+  user-select: none;
+  padding: 8px 0;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--theme, #de9443);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Sticky Column */
+.stickySidebar {
+  position: sticky;
+  top: 30px;
+}
+
+/* Product List in Order Summary */
+.productList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.productRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.productThumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+
+.productMeta {
+  flex: 1;
+}
+
+.productTitle {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--header, #050505);
+  margin: 0 0 2px 0;
+}
+
+.productSub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.productPrice {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--header, #050505);
+}
+
+/* Coupon Box */
+.couponBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.couponInput {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  font-size: 13.5px;
+  text-transform: uppercase;
+  background-color: #fafbfc;
+  outline: none;
+}
+
+.couponBtn {
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.couponBtn:hover {
+  background-color: var(--theme, #de9443);
+}
+
+/* Shipping Methods */
+.shippingOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.shippingCard {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #fafbfc;
+}
+
+.shippingCardActive {
+  border-color: var(--theme, #de9443);
+  background-color: #fffcf8;
+  box-shadow: 0 2px 10px rgba(222, 148, 67, 0.12);
+}
+
+.shippingLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--header, #050505);
+}
+
+.shippingPrice {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--header, #050505);
+}
+
+/* Price Totals */
+.summaryBlock {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 16px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summaryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #475569;
+}
+
+.summaryTotal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--header, #050505);
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 4px;
+}
+
+.totalPriceAmount {
+  font-size: 24px;
+  color: var(--theme, #de9443);
+  font-weight: 900;
+}
+
+/* Payment Methods */
+.paymentOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.paymentOptionCard {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #ffffff;
+}
+
+.paymentOptionActive {
+  border-color: var(--theme, #de9443);
+  background-color: #fffcf8;
+  box-shadow: 0 4px 15px rgba(222, 148, 67, 0.15);
+}
+
+.paymentHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.paymentLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--header, #050505);
+}
+
+.paymentBody {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 13.5px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.upiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.upiPill {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+  background-color: #f8fafc;
+}
+
+/* Place Order CTA */
+.btnPlaceOrder {
+  width: 100%;
+  background-color: var(--theme, #de9443);
+  color: #ffffff;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(222, 148, 67, 0.35);
+  margin-top: 20px;
+}
+
+.btnPlaceOrder:hover {
+  background-color: var(--theme2, #f09525);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(240, 149, 37, 0.4);
+}
+
+.btnPlaceOrder:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.trustFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+/* Success Order State */
+.successCard {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 60px 30px;
+  max-width: 640px;
+  margin: 40px auto;
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.successIconCircle {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background-color: #e6f4ea;
+  color: #137333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px auto;
+}
+
+.successTitle {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--header, #050505);
+  margin-bottom: 8px;
+}
+
+.successSub {
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 32px;
+}
+
+.successSummaryBox {
+  background-color: #fcfbf9;
+  border: 1px solid #f0e6d6;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.successActionRow {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+/* Responsive Rules */
+@media (max-width: 1024px) {
+  .checkoutGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .stickySidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .successActionRow {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 16px;
+  }
+  .card {
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+  .title {
+    font-size: 24px;
+  }
+  .input,
+  .select,
+  .textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .btnPlaceOrder {
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+}

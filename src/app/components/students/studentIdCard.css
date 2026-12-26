@@ -1,0 +1,326 @@
+/* ==========================================================================
+   SARASWATAM STUDENT PROFILE ID CARD STYLES
+   Vertical Portrait 3:4 Aspect Ratio, Premium Educational Institution Style
+   ========================================================================== */
+
+.student-id-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.student-id-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn-print-student-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #DE9443;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(222, 148, 67, 0.28);
+}
+
+.btn-print-student-card:hover {
+  background-color: #c97f33;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(201, 127, 51, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Card Container (Portrait, 3:4 standard ID ratio)
+   -------------------------------------------------------------------------- */
+.student-id-card {
+  width: 360px;
+  min-height: 500px;
+  background-color: #FFFDF8;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(222, 148, 67, 0.08);
+  border: 1px solid rgba(222, 148, 67, 0.25);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0F172A;
+  user-select: none;
+}
+
+/* --------------------------------------------------------------------------
+   Header with Saffron-Orange Curved Finish & Double Layer Waves
+   -------------------------------------------------------------------------- */
+.student-card-header {
+  background: linear-gradient(135deg, #DE9443 0%, #D48432 100%);
+  padding: 16px 16px 24px 16px;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.student-card-brand-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 2px 4px 0 4px;
+}
+
+.student-card-official-logo {
+  max-width: 295px;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.12));
+}
+
+.student-card-header-curves {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 18px;
+  pointer-events: none;
+}
+
+.student-card-header-curves svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Card Body
+   -------------------------------------------------------------------------- */
+.student-card-body {
+  padding: 14px 22px 16px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+/* Title with Side Accent Lines */
+.student-card-title-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.accent-line {
+  height: 1.5px;
+  width: 32px;
+  background: linear-gradient(90deg, rgba(222, 148, 67, 0.2), #DE9443);
+  border-radius: 2px;
+}
+
+.student-card-title-wrap .accent-line:last-child {
+  background: linear-gradient(90deg, #DE9443, rgba(222, 148, 67, 0.2));
+}
+
+.student-card-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #0F172A;
+  margin: 0;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Passport Photo Frame
+   -------------------------------------------------------------------------- */
+.student-photo-wrapper {
+  margin-bottom: 10px;
+}
+
+.student-photo-frame {
+  width: 100px;
+  height: 120px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid #DE9443;
+  padding: 2.5px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 14px rgba(222, 148, 67, 0.16);
+}
+
+.student-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Profile ID Box
+   -------------------------------------------------------------------------- */
+.student-profile-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #FEF3E2;
+  border: 1px solid #F6D6A8;
+  padding: 4px 22px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  min-width: 170px;
+}
+
+.badge-title {
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+}
+
+.badge-id {
+  color: #DE9443;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  line-height: 1.2;
+}
+
+/* --------------------------------------------------------------------------
+   Student Information Table
+   -------------------------------------------------------------------------- */
+.student-details-table {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #F1E5D5;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+  margin-bottom: 10px;
+}
+
+.student-row {
+  display: flex;
+  align-items: center;
+  padding: 6.5px 12px;
+  border-bottom: 1px solid #F6EDE2;
+  font-size: 12px;
+}
+
+.student-row:last-child {
+  border-bottom: none;
+}
+
+.student-icon {
+  width: 22px;
+  color: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+.student-label {
+  width: 86px;
+  font-weight: 700;
+  color: #0F172A;
+  flex-shrink: 0;
+}
+
+.student-val {
+  flex: 1;
+  font-weight: 700;
+  color: #0F172A;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* --------------------------------------------------------------------------
+   Lotus Motif Divider
+   -------------------------------------------------------------------------- */
+.student-card-lotus-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.lotus-line {
+  height: 1px;
+  width: 44px;
+  background: linear-gradient(90deg, transparent, #DE9443);
+}
+
+.student-card-lotus-divider .lotus-line:last-child {
+  background: linear-gradient(90deg, #DE9443, transparent);
+}
+
+.lotus-svg {
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Footer Decorative Waves
+   -------------------------------------------------------------------------- */
+.student-card-footer-waves {
+  width: 100%;
+  height: 40px;
+  margin-top: auto;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.student-card-footer-waves svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Print Media Styles (Exact 3:4 Print Layout)
+   -------------------------------------------------------------------------- */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  #printable-student-id-card,
+  #printable-student-id-card * {
+    visibility: visible;
+  }
+
+  #printable-student-id-card {
+    position: absolute;
+    left: 50%;
+    top: 50px;
+    transform: translateX(-50%);
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+

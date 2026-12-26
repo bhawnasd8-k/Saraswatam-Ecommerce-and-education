@@ -1,0 +1,788 @@
+/* Scoped styles for About Us Page */
+.aboutPage {
+  background-color: #fdf6ec;
+  color: #4F536C;
+  font-family: inherit;
+  overflow-x: hidden;
+  padding-bottom: 60px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+/* ==========================================================================
+   1. HERO SECTION
+   ========================================================================== */
+.heroSection {
+  background: linear-gradient(180deg, #fdf6ec 0%, #f5e6d0 100%);
+  padding: 40px 0 60px 0;
+  border-bottom: 1px solid rgba(222, 148, 67, 0.15);
+  position: relative;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #727692;
+  margin-bottom: 24px;
+}
+
+.breadcrumbLink {
+  color: #de9443;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.breadcrumbLink:hover {
+  color: #c87e2f;
+  text-decoration: underline;
+}
+
+.breadcrumbSeparator {
+  color: #a0a4b8;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  background: rgba(222, 148, 67, 0.12);
+  border: 1px solid rgba(222, 148, 67, 0.3);
+  color: #c87e2f;
+  font-size: 0.825rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 50px;
+  margin-bottom: 16px;
+}
+
+.heroHeading {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: #050505;
+  line-height: 1.18;
+  margin-bottom: 20px;
+}
+
+.heroDescription {
+  font-size: 1.125rem;
+  color: #555975;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.heroVisualCard {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(5, 5, 5, 0.08);
+  border: 4px solid #ffffff;
+  background: #ffffff;
+}
+
+.heroImage {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.heroVisualCard:hover .heroImage {
+  transform: scale(1.02);
+}
+
+.floatingTag {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(5, 5, 5, 0.85);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.floatingTagDot {
+  width: 8px;
+  height: 8px;
+  background-color: #de9443;
+  border-radius: 50%;
+}
+
+/* ==========================================================================
+   STATISTICS BAR
+   ========================================================================== */
+.statsSection {
+  margin-top: -30px;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 60px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 24px 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(222, 148, 67, 0.2);
+}
+
+.statItem {
+  text-align: center;
+  padding: 8px 12px;
+  border-right: 1px solid #f0e4d4;
+}
+
+.statItem:last-child {
+  border-right: none;
+}
+
+.statNumber {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #de9443;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #050505;
+}
+
+/* ==========================================================================
+   2. WELCOME / ABOUT SECTION
+   ========================================================================== */
+.welcomeSection {
+  padding: 40px 0 60px 0;
+}
+
+.welcomeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.imageCardWrapper {
+  position: relative;
+}
+
+.welcomeImageCard {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(5, 5, 5, 0.07);
+  border: 4px solid #ffffff;
+  background: #ffffff;
+}
+
+.welcomeImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.welcomeBadge {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  background: #de9443;
+  color: #ffffff;
+  padding: 14px 22px;
+  border-radius: 16px;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(222, 148, 67, 0.35);
+  font-size: 0.9rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.sectionHeading {
+  font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  color: #050505;
+  margin-bottom: 18px;
+  line-height: 1.25;
+}
+
+.leadParagraph {
+  font-size: 1.05rem;
+  color: #3b3e52;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.featureCheckList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.checkItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #050505;
+}
+
+.checkIcon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(222, 148, 67, 0.15);
+  color: #de9443;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   3. OUR APPROACH SECTION
+   ========================================================================== */
+.approachSection {
+  padding: 60px 0;
+  background: #ffffff;
+  border-radius: 32px;
+  margin: 30px 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  border: 1px solid #f2e4d4;
+}
+
+.sectionHeaderCenter {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 48px auto;
+}
+
+.approachIntro {
+  font-size: 1.05rem;
+  color: #555975;
+  line-height: 1.75;
+}
+
+.cardsGrid4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.approachCard {
+  background: #fdf6ec;
+  border-radius: 20px;
+  padding: 28px 24px;
+  border: 1px solid rgba(222, 148, 67, 0.2);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.approachCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(222, 148, 67, 0.15);
+  border-color: #de9443;
+  background: #ffffff;
+}
+
+.cardIconBox {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #de9443;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 18px rgba(222, 148, 67, 0.3);
+}
+
+.cardTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #050505;
+  margin-bottom: 10px;
+}
+
+.cardDesc {
+  font-size: 0.925rem;
+  color: #555975;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   4. WHY E-LEARNING SECTION
+   ========================================================================== */
+.whySection {
+  padding: 60px 0;
+}
+
+.whyCardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.whyCard {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 24px;
+  box-shadow: 0 8px 24px rgba(5, 5, 5, 0.04);
+  border: 1px solid #f0e2d0;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.whyCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #de9443;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.whyCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px rgba(5, 5, 5, 0.09);
+}
+
+.whyCard:hover::before {
+  opacity: 1;
+}
+
+.whyIcon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   5. OUR JOURNEY (TIMELINE)
+   ========================================================================== */
+.journeySection {
+  padding: 60px 0;
+  background: #ffffff;
+  border-radius: 32px;
+  margin: 30px 0;
+  border: 1px solid #f2e4d4;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+.journeyBox {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  align-items: center;
+  background: linear-gradient(135deg, #fdf6ec 0%, #f7e8d4 100%);
+  border-radius: 24px;
+  padding: 40px;
+  border: 1px solid rgba(222, 148, 67, 0.25);
+}
+
+.journeyYearBadge {
+  background: #050505;
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(5, 5, 5, 0.2);
+}
+
+.yearNumber {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #de9443;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.yearText {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.journeyContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.journeyParagraph {
+  font-size: 1.075rem;
+  color: #3b3e52;
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   6. OUR MISSION & 7. LEARNING WITHOUT BOUNDARIES
+   ========================================================================== */
+.splitSection {
+  padding: 60px 0;
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0e2d0;
+  margin-bottom: 48px;
+}
+
+.missionPillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.pillarCard {
+  background: #fdf6ec;
+  padding: 16px;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #050505;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(222, 148, 67, 0.2);
+}
+
+.pillarIcon {
+  color: #de9443;
+  font-size: 1.2rem;
+}
+
+.boundariesGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0e2d0;
+}
+
+.boundariesTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.tagPill {
+  background: rgba(222, 148, 67, 0.12);
+  color: #c87e2f;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid rgba(222, 148, 67, 0.25);
+}
+
+.sideImage {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================================================
+   8. OUR VISION SECTION
+   ========================================================================== */
+.visionSection {
+  background: linear-gradient(135deg, #050505 0%, #1a1c24 100%);
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 56px 48px;
+  margin: 40px 0 60px 0;
+  box-shadow: 0 20px 45px rgba(5, 5, 5, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.visionSection::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(222, 148, 67, 0.2) 0%, rgba(0, 0, 0, 0) 70%);
+  pointer-events: none;
+}
+
+.visionQuoteIcon {
+  font-size: 3rem;
+  color: #de9443;
+  line-height: 1;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.visionHeading {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.visionText {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 860px;
+}
+
+.mahaguruHighlight {
+  color: #de9443;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(222, 148, 67, 0.5);
+  text-underline-offset: 4px;
+}
+
+/* ==========================================================================
+   9. HELP US IMPROVE (CTA)
+   ========================================================================== */
+.ctaSection {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 48px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05);
+  border: 2px dashed #de9443;
+  margin-bottom: 40px;
+}
+
+.ctaHeading {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #050505;
+  margin-bottom: 12px;
+}
+
+.ctaText {
+  font-size: 1.05rem;
+  color: #555975;
+  max-width: 600px;
+  margin: 0 auto 28px auto;
+  line-height: 1.6;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #de9443;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(222, 148, 67, 0.35);
+}
+
+.ctaBtn:hover {
+  background: #c87e2f;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(222, 148, 67, 0.45);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (MOBILE & TABLET)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .heroGrid,
+  .welcomeGrid,
+  .missionGrid,
+  .boundariesGrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .cardsGrid4,
+  .whyCardGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .journeyBox {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 30px;
+  }
+
+  .journeyYearBadge {
+    padding: 20px;
+  }
+
+  .yearNumber {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .heroSection {
+    padding: 24px 0 40px 0;
+  }
+
+  .heroHeading {
+    font-size: 1.8rem;
+  }
+
+  .heroImage,
+  .welcomeImage,
+  .sideImage {
+    height: 260px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px 16px;
+    gap: 16px;
+  }
+
+  .statItem {
+    border-right: none;
+    border-bottom: 1px solid #f0e4d4;
+    padding-bottom: 12px;
+  }
+
+  .statItem:nth-child(3),
+  .statItem:nth-child(4) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .welcomeBadge {
+    position: relative;
+    top: 0;
+    right: 0;
+    margin-top: 12px;
+    display: inline-block;
+  }
+
+  .approachSection,
+  .journeySection {
+    padding: 36px 16px;
+    border-radius: 20px;
+    margin: 20px 0;
+  }
+
+  .missionGrid,
+  .boundariesGrid {
+    padding: 24px 18px;
+    border-radius: 20px;
+  }
+
+  .missionPillars {
+    grid-template-columns: 1fr;
+  }
+
+  .visionSection {
+    padding: 36px 20px;
+    border-radius: 20px;
+  }
+
+  .visionHeading {
+    font-size: 1.6rem;
+  }
+
+  .visionText {
+    font-size: 1.05rem;
+  }
+
+  .ctaSection {
+    padding: 32px 18px;
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cardsGrid4,
+  .whyCardGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroHeading {
+    font-size: 1.6rem;
+  }
+
+  .sectionHeading {
+    font-size: 1.45rem;
+  }
+
+  .statNumber {
+    font-size: 1.6rem;
+  }
+
+  .statLabel {
+    font-size: 0.8rem;
+  }
+
+  .ctaBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}

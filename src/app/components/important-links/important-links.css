@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Saraswatam Important Links Section Styles
+   Grounded strictly in main.css variables:
+   --theme: #de9443, --theme2: #f09525, --bg: #fdf6ec, --text: #4F536C, --header: #050505
+   ========================================================================== */
+
+.important-links-section {
+  background-color: var(--body, #ffffff);
+  padding: 70px 0 90px 0;
+  color: var(--text, #4F536C);
+  font-family: inherit;
+  position: relative;
+}
+
+.important-links-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 1. Header Area */
+.important-links-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.important-links-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 18px;
+  background-color: var(--bg, #fdf6ec);
+  color: var(--theme, #de9443);
+  border: 1px solid var(--border-3, #D0E1E7);
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  letter-spacing: 0.3px;
+}
+
+.badge-icon {
+  color: var(--theme, #de9443);
+}
+
+.important-links-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--header, #050505);
+  margin-bottom: 12px;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+}
+
+.important-links-title .highlight-important {
+  color: var(--theme, #de9443);
+}
+
+.important-links-title .highlight-links {
+  color: var(--header, #050505);
+}
+
+.important-links-subtitle {
+  font-size: 16px;
+  color: var(--text, #4F536C);
+  max-width: 620px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+}
+
+.important-links-divider {
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--theme, #de9443), var(--theme2, #f09525));
+  border-radius: 3px;
+  margin: 0 auto;
+}
+
+/* 2. Horizontal Link Cards List */
+.important-links-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.important-link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1.5px solid var(--border-2, #D4DCED);
+  border-radius: 16px;
+  padding: 20px 28px;
+  min-height: 88px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.03);
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  outline: none;
+}
+
+/* Light Pastel Colorful Background Variants for Each Card */
+.important-link-card:nth-child(6n + 1) {
+  background-color: #FFF9F2; /* Soft Golden Amber */
+  border-color: #FCE8D5;
+}
+.important-link-card:nth-child(6n + 1):hover {
+  background-color: #FFF3E6;
+  border-color: #DE9443;
+  box-shadow: 0 10px 30px rgba(222, 148, 67, 0.18);
+}
+
+.important-link-card:nth-child(6n + 2) {
+  background-color: #F0F7FF; /* Soft Pastel Azure Blue */
+  border-color: #D6E8FF;
+}
+.important-link-card:nth-child(6n + 2):hover {
+  background-color: #E2F0FF;
+  border-color: #3B82F6;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.18);
+}
+
+.important-link-card:nth-child(6n + 3) {
+  background-color: #F0FDF4; /* Soft Pastel Mint Green */
+  border-color: #D1F7DB;
+}
+.important-link-card:nth-child(6n + 3):hover {
+  background-color: #DCFCE7;
+  border-color: #10B981;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18);
+}
+
+.important-link-card:nth-child(6n + 4) {
+  background-color: #F8F5FF; /* Soft Lavender Purple */
+  border-color: #E9DCFF;
+}
+.important-link-card:nth-child(6n + 4):hover {
+  background-color: #F3E8FF;
+  border-color: #8B5CF6;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.18);
+}
+
+.important-link-card:nth-child(6n + 5) {
+  background-color: #FFF5F5; /* Soft Pastel Rose Coral */
+  border-color: #FDE2E4;
+}
+.important-link-card:nth-child(6n + 5):hover {
+  background-color: #FFE4E6;
+  border-color: #F43F5E;
+  box-shadow: 0 10px 30px rgba(244, 63, 94, 0.18);
+}
+
+.important-link-card:nth-child(6n + 6) {
+  background-color: #F0FDFA; /* Soft Pastel Teal */
+  border-color: #CCFBF1;
+}
+.important-link-card:nth-child(6n + 6):hover {
+  background-color: #E6FFFA;
+  border-color: #14B8A6;
+  box-shadow: 0 10px 30px rgba(20, 184, 166, 0.18);
+}
+
+.important-link-card:focus-visible {
+  border-color: var(--theme, #de9443);
+  box-shadow: 0 0 0 3px rgba(222, 148, 67, 0.25);
+}
+
+/* Card Desktop Hover Lift */
+.important-link-card:hover {
+  transform: translateY(-3px);
+}
+
+.important-link-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Soft Rounded Icon Box */
+.important-link-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1.5px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 4px;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.important-link-card:hover .important-link-icon-box {
+  border-color: var(--theme, #de9443);
+  transform: scale(1.05);
+  box-shadow: 0 4px 14px rgba(222, 148, 67, 0.18);
+}
+
+.important-link-official-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Link Name & Subtitle */
+.important-link-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.important-link-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--header, #050505);
+  margin: 0;
+  line-height: 1.35;
+  transition: color 0.25s ease;
+  word-break: break-word;
+}
+
+.important-link-card:hover .important-link-name {
+  color: var(--theme, #de9443);
+}
+
+.important-link-subtext {
+  font-size: 13px;
+  color: #64748B;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Circular Arrow Action Button */
+.important-link-action {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #FAFBFD;
+  color: #64748B;
+  border: 1px solid var(--border-2, #D4DCED);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 20px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.important-link-card:hover .important-link-action {
+  background-color: var(--theme, #de9443);
+  color: var(--white, #ffffff);
+  border-color: var(--theme, #de9443);
+  transform: translate(3px, -3px);
+  box-shadow: 0 4px 12px rgba(222, 148, 67, 0.3);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 992px) {
+  .important-links-section {
+    padding: 50px 0 70px 0;
+  }
+
+  .important-links-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .important-link-card {
+    padding: 16px 20px;
+    min-height: 76px;
+    border-radius: 14px;
+  }
+
+  .important-link-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+
+  .important-link-name {
+    font-size: 16px;
+  }
+
+  .important-link-subtext {
+    font-size: 12px;
+  }
+
+  .important-link-action {
+    width: 38px;
+    height: 38px;
+    margin-left: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .important-links-badge {
+    font-size: 12px;
+    padding: 5px 14px;
+  }
+
+  .important-links-title {
+    font-size: 26px;
+  }
+
+  .important-links-subtitle {
+    font-size: 14px;
+  }
+
+  .important-link-left {
+    gap: 14px;
+  }
+
+  .important-link-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+
+  .important-link-name {
+    font-size: 15px;
+  }
+
+  .important-link-subtext {
+    display: none; /* Keep mobile presentation clean & un-congested */
+  }
+
+  .important-link-action {
+    width: 34px;
+    height: 34px;
+    margin-left: 10px;
+  }
+}

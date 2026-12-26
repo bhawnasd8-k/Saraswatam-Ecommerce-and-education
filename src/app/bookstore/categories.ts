@@ -1,0 +1,111 @@
+export const categories = [
+  {
+    id: 1,
+    name: "Hindi Literature",
+    books: 125,
+    image: "/img/categoryimg/01.png",
+  },
+  {
+    id: 2,
+    name: "Sanskrit",
+    books: 98,
+    image: "/img/categoryimg/02.png",
+  },
+  {
+    id: 3,
+    name: "Ayurveda",
+    books: 75,
+    image: "/img/categoryimg/03.png",
+  },
+  {
+    id: 4,
+    name: "History",
+    books: 82,
+    image: "/img/categoryimg/04.png",
+  },
+  {
+    id: 5,
+    name: "Spiritual",
+    books: 66,
+    image: "/img/categoryimg/05.png",
+  },
+  {
+    id: 6,
+    name: "Education",
+    books: 105,
+    image: "/img/categoryimg/06.png",
+  },
+   {
+    id: 7,
+    name: "Hindi Literature",
+    books: 125,
+    image: "/img/categoryimg/01.png",
+  },
+  {
+    id: 8,
+    name: "Sanskrit",
+    books: 98,
+    image: "/img/categoryimg/02.png",
+  },
+  {
+    id: 9,
+    name: "Ayurveda",
+    books: 75,
+    image: "/img/categoryimg/03.png",
+  },
+  {
+    id: 10,
+    name: "History",
+    books: 82,
+    image: "/img/categoryimg/04.png",
+  },
+  {
+    id: 11,
+    name: "Spiritual",
+    books: 66,
+    image: "/img/categoryimg/05.png",
+  },
+  {
+    id: 12,
+    name: "Education",
+    books: 105,
+    image: "/img/categoryimg/06.png",
+  },
+
+   {
+    id: 13,
+    name: "Hindi Literature",
+    books: 125,
+    image: "/img/categoryimg/01.png",
+  },
+  {
+    id: 14,
+    name: "Sanskrit",
+    books: 98,
+    image: "/img/categoryimg/02.png",
+  },
+  {
+    id: 15,
+    name: "Ayurveda",
+    books: 75,
+    image: "/img/categoryimg/03.png",
+  },
+  {
+    id: 24,
+    name: "History",
+    books: 82,
+    image: "/img/categoryimg/04.png",
+  },
+  {
+    id: 16,
+    name: "Spiritual",
+    books: 66,
+    image: "/img/categoryimg/05.png",
+  },
+  {
+    id: 17,
+    name: "Education",
+    books: 105,
+    image: "/img/categoryimg/06.png",
+  },
+];
